@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #fdf2f8 0%, #fae8ff 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #701a75;
+  padding: 20px;
+}
+
+#inbox, #compose, #sent, #archived, #logout {
+  background: linear-gradient(135deg, #d946ef 0%, #be185d 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#inbox:hover, #compose:hover, #sent:hover, #archived:hover, #logout:hover {
+  opacity: 0.85;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #f0abfc;
+  margin: 15px 0;
+}
+
+h3 {
+  color: #86198f;
+  margin-bottom: 10px;
+}
+
+#compose-form {
+  max-width: 600px;
+}
+
+#compose-form input, #compose-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 2px solid #f0abfc;
+  border-radius: 10px;
+  font-size: 14px;
+  background: white;
+  color: #701a75;
+}
+
+#compose-form textarea {
+  height: 200px;
+  resize: vertical;
+}
+
+#compose-form input[type="submit"] {
+  background: linear-gradient(135deg, #d946ef 0%, #be185d 100%);
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  width: auto;
+  padding: 10px 25px;
+}
+
+#emails-view div {
+  background: white;
+  border: 1px solid #f0abfc !important;
+  border-radius: 10px;
+  padding: 12px !important;
+  margin: 8px 0 !important;
+  transition: transform 0.15s;
+}
+
+#emails-view div:hover {
+  transform: scale(1.01);
+  border-color: #d946ef !important;
+}
+
+button#archive-btn, button#reply-btn {
+  background: linear-gradient(135deg, #d946ef 0%, #be185d 100%);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  margin: 5px 5px 0 0;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button#archive-btn:hover, button#reply-btn:hover {
+  opacity: 0.85;
+}
