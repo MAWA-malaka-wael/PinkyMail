@@ -121,3 +121,18 @@ button#archive-btn, button#reply-btn {
 button#archive-btn:hover, button#reply-btn:hover {
   opacity: 0.85;
 }
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+  
+  #emails {
+    font-size: 13px;
+  }
+  
+  button {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
